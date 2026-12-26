@@ -14,4 +14,11 @@ export function solve(f) {
   const saldo = teto - gasto;
   return [["Gasto", dinheiro(gasto)], ["Saldo", dinheiro(saldo)],
   ["Situação", saldo < 0 ? "Acima do teto" : "Dentro do teto"]];
+
+  
+}
+
+export function percentual(f) {
+  const gasto = list(f.itens).map(number).reduce((a, b) => a + b, 0);
+  return gasto / number(f.limite) * 100;
 }

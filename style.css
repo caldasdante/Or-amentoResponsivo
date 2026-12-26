@@ -94,3 +94,19 @@ td {
         grid-template-columns: 1fr
     }
 }
+.barra {
+    height: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    overflow: hidden
+}
+
+.barra div {
+    height: 100%;
+    background: var(--accent);
+    transition: width .4s
+}
+
+.barra.estourou div {
+    background: #e5484d
+}
